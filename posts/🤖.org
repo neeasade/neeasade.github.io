@@ -1,0 +1,13 @@
+#+title: 🤖
+#+title_extra:
+#+pubdate: <2026-11-30>
+#+filetags:
+#+rss_title:
+
+For roughly a year now, I have prefixed the commits a clanker makes with a robot emoji. It is meant to signal that I perhaps didn't even read the code in the commit, and so will be less able to defend it in a review process. It's a greenfield-ish project with a bunch of moving parts in the prototype phase, so I've found this acceptable.
+
+One barrier I've been reluctant to cross generally has been having the llm write the commit messages as well. Doing it manually means that the dividing lines across changes will (hopefully) stick better for future me, but it means the commits may lose the paragraphs of slop context bots love to shove into their commit messages, which may prove nice for future repository archaeologists (TBD I think). 
+
+As time goes on, it may be the human commits that need indicated for a signal boost rather than a "sus" indicator. I've been in a strapped position at $WORK and have been leveraging llms a bunch, so that probably biases my 🤖 level.
+
+
