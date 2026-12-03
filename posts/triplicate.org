@@ -1,12 +1,45 @@
 #+title: SMOOSH
-#+title_extra: kerning be damned
-#+pubdate: <2026-10-05>
+#+title_extra: keming be damned
+#+pubdate: <2026-12-03>
 #+filetags:
 #+rss_title:
 #+hidden: t
 
-Go Mono has been my favorite font for years. I drove Triplicate as well for a little bit, and was depressed to find it wasn't for me. I even tried to go away from go mono from time to time, but the market for monospace serif'd fonts is small, and it turns out I love fat fucking slabs on my characters.
+Go Mono has been my favorite font for years. I drove Triplicate as well for a little bit, and was depressed to find it wasn't for me. I even tried to go away from go mono from time to time, but the market for monospace serif'd fonts is small, and it turns out I love /fat fucking slabs/ on my characters.
 
-Anyway basically a decade ago I was a big fan of browsing [[https://practicaltypography.com/][Practical Typography]] and navel gazing on opinions concerning ligatures, spacing, and things
+Anyway basically a decade ago I was a big fan of browsing [[https://practicaltypography.com/][Practical Typography]] and navel gazing on opinions concerning ligatures, spacing, padding, and everything inbetween. As someone who looked at text all day, I rationalized it was worth spending some coin on, and so I purchased 2 of Mr Butterick's lovely fonts.
 
-~8 years ago I purchased 2 fonts from
+/Equity/ was everything I could hope for in a body text font. At the time of this writing it should be what is rendered on the page right now! and I'm currently using it on my ereader as well. Triplicate however left me with some conflicted feelings. I wanted to love it, but it's too spacious for me. A few months in, I abandoned it and returned to the wonderful Go Mono.
+
+The market for monospace fonts with serif's is slim, and the ones with slabs resembling go mono's slabs slimmer yet. Every so often I would search out a new one and always circle back. Verify Serif, Iosevka variants, Courier Prime, you name it. Anyway I got a new in-office job where I was forced away from my glorious at home 4k display, and one thing I did was tweak this setting in my alacritty.toml file:
+
+#+begin_src toml
+[font.offset]
+x = -1
+y = -2
+#+end_src
+
+This SMOOSH was comfy and also ended up fixing my qualms with triplicate, which I'm now using today. Here are some before/afters:
+
+#+begin_export html
+<style>
+/* todo: check this */
+img {
+    padding: 1em;
+}
+</style>
+#+end_export
+
+Go Mono:
+
+images(gomono_normal,gomono_smooshed)
+
+Triplicate:
+
+images(triplicate_normal,triplicate_smooshed)
+
+-----
+
+That's pretty much it. Here's the view of this post being written in Triplicate (another reason for SMOOSHING was to get some of the proportional font feel back when migrating from gui to tui emacs):
+
+images(smoosh_visual)
