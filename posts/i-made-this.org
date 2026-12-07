@@ -1,0 +1,15 @@
+#+title: "I made this"
+#+title_extra:
+#+pubdate: <2026-12-07>
+#+filetags:
+#+rss_title:
+#+hidden: t
+
+I remember having a thought around half a year ago, and today [[https://lobste.rs/s/vjmkx5/yes_p_256_is_probably_cooked#c_bsmdep][this]] lobsters comment reminded me of it. As llm usage is more and more common, there will be no incentive to separate human vs llm-assisted work. "I made this" and "I used an llm to make this" will be synonymous. It is too convenient, and human laziness is too strong. We are currently living in the middle zone where people are trying to find their lines to gatekeep and define what counts as what, but as time continues and norms shift, the line with any meaning in the mainstream will continue to erode.
+
+# outline
+
+# maybe this has been always been the case with language,
+# -> means there's a large setup to establish agreed definitions
+# -> eg shared vocab in military, church, specialized fields
+# -> something about safe spaces and the feeling of not having to worry about such distinctions --> maybe represents a sort of "giving up" on engagement with society/strangers because you are existing in said circles or whatever
