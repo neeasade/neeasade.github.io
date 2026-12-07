@@ -45,9 +45,23 @@ The switches are probably the most drastic change to this setup, and why I'm mak
 
 Let's look at some stats - for ref the pok3r has cherry mx clears, I've been curious about the ergo clears for some time, and ended up going with the banana. These are all tactile switches.
 
-| .               | cherry mx clear | cherry mx ergo clear | silk pom  banana |
+| 🙘               | cherry mx clear | cherry mx ergo clear | silk pom  banana |
 | actuation force | 65g             | 55g                  | 57±8             |
 | pre travel      | 2.0mm           | 2.0mm                | 2.0±0.4          |
 | total travel    | 4.0mm           | 4.0mm                | 3.4mm            |
 
 # todo: ^ this isn't quite right, pom banana has like no pretravel feel? says an llm. investigate
+
+
+** Aftermath with the knob
+
+A few months in: after spending sometime tweaking various bindings, the knob is basically useless to me, more a gimmick than something I find myself using day to day. Reaching for it takes me too far from the home row, so it just doesn't make it into muscle memory. Things I've bound it to/had fun with:
+
+- Niri window resizing/focus
+- Volume up/down
+- Page Up/Page Down
+- Color brightness/tweaking
+
+But all of these things or sort of in the "novel" rather than useful category. Volume is probably the most boring and most useful. I think on a windows machine it could be nice to be bound to switch desktops (the default bindings for that are quite cumbersome)
+
+Most of the above I find myself reaching for the scrollwheel on my mouse rather than the knob. Maybe if I was traveling and had a crappy mouse it would feel more natural to use.
