@@ -1,0 +1,22 @@
+#+title: rainbow goblins
+#+title_extra:
+#+pubdate: <2026-12-09>
+#+filetags:
+#+rss_title:
+#+hidden: t
+
+# todo: include the album cover art -
+
+[[https://en.wikipedia.org/wiki/Masayoshi_Takanaka][Masayoshi Takanaka]] is a music artist who takes me places via the guitar. He has also emitted a fuckton of studio albums. For me, his most impactful album is "The Rainbow Goblins", a narrative album where a voice sets the scene in-between songs, depicting a peaceful album set upon by a pack of goblins. It's long been a comfort album for me, unlocking my ability to both relax and do things if I'm stuck. Later I learned there was another goblin album! and then just last night, yet a third! So I'll list them here. I see no other rainbows or goblins mentioned on his wikipedia page (aside from the live performances).
+
+I'll not talk about the story that is told within the albums in case you would like to experience that for yourself. The /40th Year Rainbow/ is not a narrative album.
+
+# todo: album art+title -> link etc
+
+# The Rainbow Goblins: https://www.youtube.com/watch?v=bTP1y6NuR3M&list=PLyrPbC3KTbyEkUH8gikDSTXOmyluzTPmg&index=1
+# white goblin: https://www.youtube.com/watch?v=0M35vHDi_LM
+# 40th year rainbow: https://www.youtube.com/watch?v=pAKKK7w92T0
+
+- The Rainbow Goblins (1981)
+- The White Goblin (1997)
+- 40th Year Rainbow (2011)
