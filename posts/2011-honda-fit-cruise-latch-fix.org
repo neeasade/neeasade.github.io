@@ -1,0 +1,12 @@
+#+title: 2011 Honda Fit Cruise Latch Fix
+#+title_extra: Adding to the SEO
+#+pubdate: <2026-12-10>
+#+filetags:
+#+rss_title:
+#+hidden: t
+
+It's apparently common for the cruise control toggle to fail on 2nd gen Honda Fits. The replacement part seems to be ~$200 at time of writing, but there's also this penny trick, recalled from a reddit comment: *Push in the cruise control toggle and insert a penny into the gap at the bottom, and it will keep the toggle in place*
+
+Picture:
+
+# todo: image
