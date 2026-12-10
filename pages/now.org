@@ -1,15 +1,23 @@
 #+title: life rn
-#+title_extra: Oct 2026
 
-# NB: archive entries below (GG)
+# category inspo:
+# *reading* *fit* *tech* *love* *work* *fit* *play* *emacs* *money*
+
+# - *category*: thing
 
 This is a [[https://sive.rs/nowff][now page]].
 
-- *reading*: Malazan, after a detour binge of "The Will of the Many" series
-- *fit*: reconnecting with my yoga routine
-- *tech*: seeking synthesis of the little man in my machine and the little man in my head
+#+title_extra: Dec 2026
+
+My 2027 planner started Dec 2026, so I'm battling constancy with my {{{bloglink(4 habits)}}}. Chiefly: My yoga routine.
+
+- work: cpp junk, munging protocols of various kinds over CAN
+- tech: after a year with niri, it's time to seek alternatives
+- reading: bouncing between Dostoevsky and Steven Erikson
 
 
+# -----
+# NB: archived entries below (search "foldstart")
 
 
 
@@ -150,13 +158,17 @@ details {
 </style>
 #+end_export
 
-
-
 {{{foldstart(ᴛʜᴇ ᴘᴀꜱᴛ)}}}
 
-#+begin_export html
-<h3>July 2026</h3>
-#+end_export
+# -----
+{{{htag(h3, Oct 2026)}}}
+
+- *reading*: Malazan, after a detour binge of "The Will of the Many" series
+- *fit*: reconnecting with my yoga routine
+- *tech*: seeking synthesis of the little man in my machine and the little man in my head
+
+# -----
+{{{htag(h3, July 2026)}}}
 
 This is a [[https://sive.rs/nowff][now page]].
 
@@ -169,13 +181,8 @@ This is a [[https://sive.rs/nowff][now page]].
 
 Inspired to start this page after checking on [[https://evalapply.org][a peer]].
 
-
-
-#+begin_export html
-<h3> Pre-2026 </h3>
-#+end_export
-
-{{{htag(h3, test)}}}
+# -----
+{{{htag(h3, Pre-2026)}}}
 
 12 years in 21 sentences:
 
