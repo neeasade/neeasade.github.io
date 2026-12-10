@@ -11,9 +11,9 @@ This is a [[https://sive.rs/nowff][now page]].
 
 My 2027 planner started Dec 2026, so I'm battling constancy with my {{{bloglink(4 habits)}}}. Chiefly: My yoga routine.
 
-- work: cpp junk, munging protocols of various kinds over CAN
-- tech: after a year with niri, it's time to seek alternatives
-- reading: bouncing between Dostoevsky and Steven Erikson
+- *work*: cpp junk, munging protocols of various kinds over CAN
+- *tech*: after a year with niri, it's time to seek alternatives
+- *reading*: bouncing between Dostoevsky and Steven Erikson
 
 
 # -----
