@@ -7,6 +7,7 @@
 
 
 I'm an Ashtanga yoga practitioner. There's a naming conflict there that (I naively assume) is meant to symbolize+evangelize the 8 limbs of yoga, parts of which are oft taught in studios and ashrams, So let's cover what they are here.
+
 A high level background: A few thousand years ago, various groups of philosophers in India were looking saying to themselves, "There is much suffering in this human life, how can we reduce it?". A few schools of thought arose, with some amount of overlap. An author named Patanjali looked around and compiled those schools of thoughts into a comprehensive text known as the yoga sutras. Patanjali was most likely not actually one person, and the dates on these compilations can range from 500BCE to 200CE. One such entry in those sutras is ashtanga yoga ("8 limbs of yoga"). And said limbs are noted below:
 
 {{{foldstart(Disclaimer)}}}
@@ -15,7 +16,6 @@ I'm not super invested in these as something to cling to in one's life, but they
 Also I'm using wikipedia as a cheat sheet here, much of this has been passed out to me in bits and pieces of my practice from various studios.
 {{{foldend}}}
 
-/N.B./ I'm using sanskrit transliteration here. EG "Ahimsā" instead of "अहिंसा"
 
 ** One: The Yamas
 
@@ -36,3 +36,19 @@ Things you /do/
 - Tapas: persistence, perseverance, austerity, asceticism, self-discipline
 - Svadhyaya: study of Vedas, study of self, self-reflection, introspection of self's thoughts, speech and actions
 - Ishvarapranidhana: contemplation of the Ishvara (God/Supreme Being, Brahman, True Self, Unchanging Reality)
+
+** Three: Asana
+
+Posture, or poses. There are many things that can be said here, but one point of said postures is to reach a state wherein you can sit and meditate comfortably for long durations of time.
+
+In the original sutras and vedas, Asana is not mentioned often. [[https://en.wikipedia.org/wiki/Yoga_as_exercise][Yoga as exercise]] was not central to any of this, and had a resurgence around ~150 years ago.
+
+** Four: Prāṇāyāma
+
+** Five: pratyāhāra
+
+** Six: dharana
+
+** Seven: dhyana
+
+** Eight: Samadhi
